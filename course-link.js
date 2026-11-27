@@ -147,7 +147,7 @@ function label(doc){
   var c = doc.course || {}, r = Object.keys(doc.results || {});
   return (c.title || '（未命名課程）') + (c.term ? ' ' + c.term : '') + '・' + (doc.students || []).length + ' 人' + (r.length ? '・已有：' + r.map(toolName).join('、') : '');
 }
-var TOOL_NAMES = {'attendance-qr':'出席時數', 'training-certificate':'發證紀錄', 'peer-review':'互評分數', 'enrollment':'報名數'};
+var TOOL_NAMES = {'attendance-qr':'出席時數', 'training-certificate':'發證紀錄', 'peer-review':'互評分數', 'enrollment':'報名數', 'quiz':'測驗成績'};
 function toolName(k){ return TOOL_NAMES[k] || k; }
 function when(doc){ var d = new Date(doc && doc.updated); return isFinite(d) ? (d.getMonth() + 1) + '/' + d.getDate() + ' ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2) : ''; }
 
