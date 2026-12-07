@@ -1,8 +1,9 @@
 // 加入主畫面＋離線可用。只清自己舊版的快取（同網域的其他工具共用 Cache Storage）。network-first＋同源快取備援，不快取跨網域請求。
-const CACHE_NAME = 'attendance-qr-v9';
+const CACHE_NAME = 'attendance-qr-v10';
 const SHELL_FILES = [
   './',
   './index.html',
+  './feedback.js',
   './data.js',
   './io.js',
   './course-link.js',
